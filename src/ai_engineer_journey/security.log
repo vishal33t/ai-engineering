@@ -1,0 +1,5 @@
+2027-01-01 15:59:01,467 - INFO - Alert 101 processed successfully
+2027-01-01 15:59:01,467 - WARNING - High severity alert detected: 101
+2027-01-01 15:59:01,467 - INFO - Alert 102 processed successfully
+2027-01-01 15:59:01,467 - ERROR - Alert 103 rejected: Invalid IP address
+2027-01-01 15:59:01,467 - ERROR - Alert 104 rejected: Invalid severity: UNKNOWN
