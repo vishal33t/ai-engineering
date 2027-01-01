@@ -1,0 +1,2 @@
+2027-01-01 14:43:39,444 | INFO | Alert 104 created for IP 192.0.2.40
+2027-01-01 14:43:39,444 | ERROR | InvalidAlertError: Empty IP address detected
